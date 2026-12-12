@@ -3,14 +3,6 @@
   "timestamp": 1790729003.0,
   "versions": [
     {
-      "timestamp": 1790729003.0,
-      "version": "oss-173",
-      "versionCode": 7304656,
-      "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/hma-oss/oss-173_7304656.zip",
-      "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/hma-oss/oss-173_7304656.md",
-      "size": 2743824
-    },
-    {
       "timestamp": 1793961446.0,
       "version": "oss-175",
       "versionCode": 7304658,
@@ -25,6 +17,14 @@
       "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/hma-oss/oss-177_7304660.zip",
       "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/hma-oss/oss-177_7304660.md",
       "size": 2597526
+    },
+    {
+      "timestamp": 1796991549.0,
+      "version": "oss-179",
+      "versionCode": 7304662,
+      "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/hma-oss/oss-179_7304662.zip",
+      "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/hma-oss/oss-179_7304662.md",
+      "size": 2631968
     }
   ]
 }
