@@ -1,6 +1,6 @@
 enable: true
 id: zygisklsposed
-last_update: 1795887663.0
+last_update: 1797601369.0
 source: https://github.com/lsposed/lsposed
 update_to: https://lsposed.zip/update.json
-versions: 2
+versions: 3
