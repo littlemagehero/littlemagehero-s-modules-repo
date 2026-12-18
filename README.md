@@ -12,7 +12,7 @@ My collection of quality root modules.
 | bindhosts | xx, KOWX712 | v2.1.5 | Systemless hosts for APatch, KernelSU and Magisk |
 | Encore Tweaks | Rem01Gaming | 5.2.2 (1571-47cdb70-main) | Special performance module for your Device. |
 | HMA-OSS Zygisk | frknkrc44 | oss-179 | A Zygisk module to hide your app list, settings, package installers and some more. |
-| LSPosed | LSPosed Developers | v2.2.2 (7954) | Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled. |
+| LSPosed | LSPosed Developers | v2.2.3 (7982) | Another enhanced implementation of Xposed Framework. Supports Android 9 ~ 17. Requires Zygisk enabled. |
 | mountify | xx, KOWX712 | v2.0.5 | Globally mounted modules via OverlayFS. |
 | Oh My Keymint | James Clef | 1.3.0-7742865 | Custom keystore implementation for Android Keystore Spoofer |
 | Play Integrity Fix [INJECT] | chiteroman, KOWX712 | v4.10-inject-s | Universal modular fix for Play Integrity on devices running Android 8-17 |
