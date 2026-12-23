@@ -9,7 +9,7 @@
   "description": "My quality modules list and goated devs that makes quality modules (based on me)",
   "metadata": {
     "version": 1,
-    "timestamp": 1798031838.385221
+    "timestamp": 1798065715.986949
   },
   "modules": [
     {
@@ -536,14 +536,14 @@
     {
       "id": "zygisk-sui(fork)",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (611-3b34bc1-release)",
-      "versionCode": 611,
+      "version": "v13.5.4.3 (612-8f6fbde-release)",
+      "versionCode": 612,
       "author": "Sui Contributors",
       "description": "Fork by XiaoTong.\\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
       "verified": false,
       "added": 0,
-      "timestamp": 1797908693.0,
-      "size": 1632309,
+      "timestamp": 1798037668.0,
+      "size": 1647893,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -566,14 +566,6 @@
       },
       "versions": [
         {
-          "timestamp": 1797441081.0,
-          "version": "v13.5.4.3 (608-17b6f49-release)",
-          "versionCode": 608,
-          "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_608-17b6f49-release.zip",
-          "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_608-17b6f49-release.md",
-          "size": 1632531
-        },
-        {
           "timestamp": 1797594036.0,
           "version": "v13.5.4.3 (609-cd2e84f-release)",
           "versionCode": 609,
@@ -588,6 +580,14 @@
           "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_611-3b34bc1-release.zip",
           "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_611-3b34bc1-release.md",
           "size": 1632309
+        },
+        {
+          "timestamp": 1798037668.0,
+          "version": "v13.5.4.3 (612-8f6fbde-release)",
+          "versionCode": 612,
+          "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_612-8f6fbde-release.zip",
+          "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_612-8f6fbde-release.md",
+          "size": 1647893
         }
       ]
     },
