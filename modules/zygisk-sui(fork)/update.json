@@ -3,14 +3,6 @@
   "timestamp": 1791305899.0,
   "versions": [
     {
-      "timestamp": 1797908693.0,
-      "version": "v13.5.4.3 (611-3b34bc1-release)",
-      "versionCode": 611,
-      "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_611-3b34bc1-release.zip",
-      "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_611-3b34bc1-release.md",
-      "size": 1632309
-    },
-    {
       "timestamp": 1798037668.0,
       "version": "v13.5.4.3 (612-8f6fbde-release)",
       "versionCode": 612,
@@ -25,6 +17,14 @@
       "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_619-51e13db-release.zip",
       "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_619-51e13db-release.md",
       "size": 1706887
+    },
+    {
+      "timestamp": 1798165679.0,
+      "version": "v13.5.4.3 (620-7e28ed4-release)",
+      "versionCode": 620,
+      "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_620-7e28ed4-release.zip",
+      "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_620-7e28ed4-release.md",
+      "size": 1712683
     }
   ]
 }
