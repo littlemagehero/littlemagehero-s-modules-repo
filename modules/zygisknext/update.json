@@ -3,14 +3,6 @@
   "timestamp": 1789877965.0,
   "versions": [
     {
-      "timestamp": 1789877965.0,
-      "version": "1.5.0 (843-5217106-release)",
-      "versionCode": 843,
-      "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisksu/1.5.0_843-5217106-release.zip",
-      "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisksu/1.5.0_843-5217106-release.md",
-      "size": 7529581
-    },
-    {
       "timestamp": 1791815458.0,
       "version": "1.5.1 (862-56ae062-release)",
       "versionCode": 862,
@@ -25,6 +17,14 @@
       "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisknext/1.5.2_864-a4a72ce-release.zip",
       "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisknext/1.5.2_864-a4a72ce-release.md",
       "size": 6714344
+    },
+    {
+      "timestamp": 1798539977.0,
+      "version": "1.5.4 (905-8e766fa-release)",
+      "versionCode": 905,
+      "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisknext/1.5.4_905-8e766fa-release.zip",
+      "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisknext/1.5.4_905-8e766fa-release.md",
+      "size": 7203196
     }
   ]
 }

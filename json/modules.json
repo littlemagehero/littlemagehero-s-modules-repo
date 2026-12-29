@@ -9,7 +9,7 @@
   "description": "My quality modules list and goated devs that makes quality modules (based on me)",
   "metadata": {
     "version": 1,
-    "timestamp": 1798507996.789683
+    "timestamp": 1798555297.840285
   },
   "modules": [
     {
@@ -536,14 +536,14 @@
     {
       "id": "zygisk-sui(fork)",
       "name": "Zygisk - Sui",
-      "version": "v13.5.4.3 (620-7e28ed4-release)",
-      "versionCode": 620,
+      "version": "v13.5.4.3 (621-e79cb0c-release)",
+      "versionCode": 621,
       "author": "Sui Contributors",
       "description": "Fork by XiaoTong.\\nModern superuser interface implementation. This module requires Magisk 24.0+ and Zygisk enabled. DO NOT add SystemUI and Settings to DenyList.",
       "verified": false,
       "added": 0,
-      "timestamp": 1798165679.0,
-      "size": 1712683,
+      "timestamp": 1798545542.0,
+      "size": 1715311,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.SEPOLICY",
@@ -566,14 +566,6 @@
       },
       "versions": [
         {
-          "timestamp": 1798037668.0,
-          "version": "v13.5.4.3 (612-8f6fbde-release)",
-          "versionCode": 612,
-          "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_612-8f6fbde-release.zip",
-          "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_612-8f6fbde-release.md",
-          "size": 1647893
-        },
-        {
           "timestamp": 1798111068.0,
           "version": "v13.5.4.3 (619-51e13db-release)",
           "versionCode": 619,
@@ -588,6 +580,14 @@
           "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_620-7e28ed4-release.zip",
           "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_620-7e28ed4-release.md",
           "size": 1712683
+        },
+        {
+          "timestamp": 1798545542.0,
+          "version": "v13.5.4.3 (621-e79cb0c-release)",
+          "versionCode": 621,
+          "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_621-e79cb0c-release.zip",
+          "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisk-sui(fork)/v13.5.4.3_621-e79cb0c-release.md",
+          "size": 1715311
         }
       ]
     },
@@ -652,8 +652,8 @@
     {
       "id": "zygisknext",
       "name": "Zygisk Next",
-      "version": "1.5.2 (864-a4a72ce-release)",
-      "versionCode": 864,
+      "version": "1.5.4 (905-8e766fa-release)",
+      "versionCode": 905,
       "author": "LSPosed Developers",
       "description": "Standalone implementation of Zygisk.",
       "categories": [
@@ -662,8 +662,8 @@
       ],
       "verified": false,
       "added": 0,
-      "timestamp": 1791901439.0,
-      "size": 6714344,
+      "timestamp": 1798539977.0,
+      "size": 7203196,
       "permissions": [
         "magisk.permission.SERVICE",
         "magisk.permission.POST_FS_DATA",
@@ -687,14 +687,6 @@
       },
       "versions": [
         {
-          "timestamp": 1789877965.0,
-          "version": "1.5.0 (843-5217106-release)",
-          "versionCode": 843,
-          "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisksu/1.5.0_843-5217106-release.zip",
-          "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisksu/1.5.0_843-5217106-release.md",
-          "size": 7529581
-        },
-        {
           "timestamp": 1791815458.0,
           "version": "1.5.1 (862-56ae062-release)",
           "versionCode": 862,
@@ -709,6 +701,14 @@
           "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisknext/1.5.2_864-a4a72ce-release.zip",
           "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisknext/1.5.2_864-a4a72ce-release.md",
           "size": 6714344
+        },
+        {
+          "timestamp": 1798539977.0,
+          "version": "1.5.4 (905-8e766fa-release)",
+          "versionCode": 905,
+          "zipUrl": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisknext/1.5.4_905-8e766fa-release.zip",
+          "changelog": "https://littlemagehero.github.io/littlemagehero-s-modules-repo/modules/zygisknext/1.5.4_905-8e766fa-release.md",
+          "size": 7203196
         }
       ]
     }
